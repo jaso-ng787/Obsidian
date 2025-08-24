@@ -1,0 +1,2 @@
+# Obsidian
+remote vault
